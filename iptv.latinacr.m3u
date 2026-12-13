@@ -1,4 +1,4 @@
 #EXTM3U #EXTINF:-1,iptv.latinacr.m3u
 https://11024.Listas_iptv.m3u 
-#EXTM3U #EXTINF:-1 tvg-logo="https://retroxtv.com/retrox_tv.png",RETROXTV 
+#EXTINF:-1 tvg-logo="https://retroxtv.com/retrox_tv.png",RETROXTV 4K
 https://183.giatvcdn.com/giatv/giatv-tvtvtv/tvtvtv/chunks.m3u8
